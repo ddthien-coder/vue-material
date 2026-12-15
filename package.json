@@ -113,7 +113,7 @@
     "url-loader": "^0.6.2",
     "vue": "^2.6.10",
     "vue-ga": "^1.1.0",
-    "vue-i18n": "^8.11.2",
+    "vue-i18n": "^11.4.22",
     "vue-loader": "^13.7.3",
     "vue-router": "^3.0.6",
     "vue-style-loader": "^3.1.2",
